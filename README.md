@@ -11,21 +11,11 @@ Here`s [subscription](https://big-up.style/artists/315216)  and  [official web s
 
 <br />
 
-## Works
+## Deploy
 
-yowan [official website](https://yowan.vercel.app/)
+## Listugin
 
-![glitch-1 copy](https://github.com/user-attachments/assets/0557c52a-bcfd-495e-b5e9-816418660436)
-
-<br />
-
-
-cosmos [official website](https://x.gd/Q1QcP)
-
-![1](https://github.com/user-attachments/assets/7d3ef56e-22a9-4bf3-9eb6-e17feb39a5b4)
-
-
-<br />
+https://listugin.com/
 
 
 
