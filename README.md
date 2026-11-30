@@ -19,7 +19,7 @@ https://listugin.com/
 
 <br />
 
-<img width="643" height="704" alt="スクリーンショット 2026-11-30 11 33 57" src="https://github.com/user-attachments/assets/632beeab-0caf-4929-8fa6-2f6b1ff94de2" />
+<img width="343" height="404" alt="スクリーンショット 2026-11-30 11 33 57" src="https://github.com/user-attachments/assets/632beeab-0caf-4929-8fa6-2f6b1ff94de2" />
 
 
 
