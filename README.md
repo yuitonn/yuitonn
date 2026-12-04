@@ -13,7 +13,7 @@ Here`s [subscription](https://big-up.style/artists/315216)  and  [official web s
 
 ## Deploy
 
-https://listugin.com
+[listguin.com](https://listugin.com)
 
 > Listugin is a Japanese-language website for music producers in Japan. It tracks prices and sale history for music production plugins and compares the current price across international stores, Japanese stores, and the maker's own store. All prices are shown in Japanese yen, including the estimated Japanese consumption tax, so readers can see the real cost before they buy.
 
